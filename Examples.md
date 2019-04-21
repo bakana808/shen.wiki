@@ -20,7 +20,7 @@ Create a tournament:
 ```javascript
 var tournament = await shen.createTournament("My sample Tournament", [userA, userB, userC]); 
 ```
-By default, tournaments use Elo with an initial rating of 1000 as the primary method of ranking users.
+By default, `shen.createTournament` creates a ladder tournament using Elo with an initial rating of 1000 as the primary method of ranking users.
 
 Adding a single match:
 ```javascript
